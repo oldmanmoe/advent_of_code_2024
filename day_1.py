@@ -38,5 +38,25 @@ def sum_lists_distance(list_a, list_b):
     print(f"RESULT OF SUM: {result}")
 
 
+
+def num_similarity_score(list_a, list_b):
+    
+    similarity_list = []
+
+    for num_a in list_a:
+        count = 0
+        for num_b in list_b:
+            if num_a == num_b:
+                count += 1
+        similarity_result = num_a * count
+        similarity_list.append(similarity_result)
         
-sum_lists_distance(list_1, list_2)
+    similarity_result = 0
+    for number in similarity_list:
+        similarity_result += number
+    
+    print(f"SIMILARITY RESULT:{similarity_result} ")
+    
+        
+sum_lists_distance(list_1, list_2)  
+num_similarity_score(list_1, list_2)
